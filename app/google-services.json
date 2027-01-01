@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418038784809",
+    "project_id": "alif-485f8",
+    "storage_bucket": "alif-485f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418038784809:android:5f0c3925cb00a14b3f4d38",
+        "android_client_info": {
+          "package_name": "com.alif.social"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsKxLi4fzW3Qgv4-k2QmEeWBglY9PKa_U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
